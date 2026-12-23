@@ -929,7 +929,7 @@ input:hover {
   width: 100%;
 
   margin-top:110px;
-  color: var(--nav-text-muted);
+  color: var(--blush);
   
   display:flex;
   flex-direction:row;
@@ -956,17 +956,17 @@ color:var(--nav-text);
   font-weight:600;
 }
 .footer p{
-  color:var(--nav-text-muted);
+  color:var(--blush);
 }
 .meo a{
   color:var(--nav-text);
   text-decoration:none;
 }
 .meo a:hover{
-  color:var(--nav-text-muted);
+  color:var(--blush);
 }
 .mao a{
-  color:var(--nav-text-muted);
+  color:var(--blush);
   text-decoration:underline;
   border:none;
 }
