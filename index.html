@@ -109,28 +109,17 @@
     </div>
 
   </div>
-<h1>Wellify 💜</h1>
 
-    <p>Subscribe to our newsletter!</p>
-
-    <form id="subscribeForm">
-
-        <input
-            type="email"
-            id="email"
-            placeholder="Enter your email"
-            required
-        >
-
-        <button type="submit">
-            Subscribe
-        </button>
-
-    </form>
-
-    <p id="message"></p>
-
+<button onclick="resetPositivity()">Reset Positivity</button>
+    <section class="generator-section"> 
+      <h2 class="section-title">Positive Message Generator</h2> 
+      <div class="generator"> 
+        <div id="suggestion"> ✨ Need a little encouragement? Get a positive message to brighten your day. </div>
+        <button onclick="generateMessage()">Give Me a Message</button> 
+      </div> 
+    </section>
     <script src="/static/script.js"></script>
+  <script src="MessageGenerator.js"></script>
   <footer class="site-footer">
     <div class="footer-content">
       <h2>Wellify 💜</h2>
