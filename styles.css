@@ -865,7 +865,7 @@ input:hover {
 
 /* Footer CSS */
 
-.site-footer {
+/* .site-footer { 
   background-color: var(--deepLavendar);
   color: white;
   text-align: center;
@@ -900,7 +900,7 @@ input:hover {
 .team-link:hover {
   background-color: #563b80;
   transform: translateY(-2px);
-}
+} */
 
 /* Footer */
 :root {
@@ -916,12 +916,12 @@ input:hover {
   --cream: #eae3f0;
  }
 .footerinner {
-  background-color: var(--midLavendar);
+  background-color: var(--deepLavendar);
 
   padding: 20px;
   text-align: center;
 
-  border-top: 1px solid var(--deepLavendar);
+  border-top: 1px solid var(--lilac);
 
 
   bottom: 0;
@@ -939,7 +939,7 @@ input:hover {
 .footerinner p{
   border: none;
 }
-.footerinner h3{
+.footerinner h3, h2{
 border: none;
 }
 .footer a{
