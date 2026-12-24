@@ -998,11 +998,11 @@ color:var(--nav-text);
   width:190px;
 }
 .footer{
-  background-color: var(--accent-burgundy);
+  background-color: var(--deepLavendar);
 }
 .footer hr{
   border: none;
-  border-top: 1px solid var(--nav-surface-glass);
+  border-top: 1px solid var(--mauve);
   margin: 20px;
   width:95%;
   text-align: center;
