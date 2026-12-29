@@ -957,6 +957,7 @@ color:var(--nav-text);
 }
 .footer p{
   color:var(--blush);
+  background-color:var(--deepLavendar);
 }
 .meo a{
   color:var(--nav-text);
