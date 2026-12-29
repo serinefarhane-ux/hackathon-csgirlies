@@ -995,6 +995,7 @@ color:var(--nav-text);
 .footer-content-left{
   line-height:1.8;
   width:190px;
+  background-color:var(--deepLavendar);
 }
 .feedback{
   line-height:1.9;
