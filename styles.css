@@ -948,10 +948,10 @@ border: none;
   border: none;
 }
 .footer a:hover{
-color:var(--nav-text);
+color:var(--blush);
 }
 .footer h3{
-  color:var(--nav-text);
+  color:var(--blush;
   font-size:15px;
   font-weight:600;
 }
@@ -960,7 +960,7 @@ color:var(--nav-text);
   background-color:var(--deepLavendar);
 }
 .meo a{
-  color:var(--nav-text);
+  color:var(--blush);
   text-decoration:none;
 }
 .meo a:hover{
@@ -1006,10 +1006,10 @@ color:var(--nav-text);
 }
 .footer p{
   border: none;
-  border-top: 1px solid var(--mauve);
   margin: 20px;
   width:95%;
   text-align: center;
+  padding:0px;
 }
 #m{
   font-size:13px;
