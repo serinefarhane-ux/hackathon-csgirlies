@@ -1001,8 +1001,8 @@ color:var(--blush);
   line-height:1.9;
   width:190px;
 }
-.footer{
-  background-color: var(--deepLavendar);
+.footer hr{
+  background-color: var(--softMauve);
 }
 .footer p{
   border: none;
