@@ -985,6 +985,7 @@ color:var(--nav-text);
   width:450px;
   line-height: 1.8;
   text-align:left;
+  background-color:var(--deepLavendar);
 }
 .footer-content-middle{
   width:200px;
@@ -1002,7 +1003,7 @@ color:var(--nav-text);
 .footer{
   background-color: var(--deepLavendar);
 }
-.footer hr{
+.footer p{
   border: none;
   border-top: 1px solid var(--mauve);
   margin: 20px;
